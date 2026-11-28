@@ -5,3 +5,6 @@ I am starting the project. When I think of games that are stuck in a loop, I thi
 The first thing I am going to do is find some assets for the background on Pinterest. I want the game to look girly and whimsical, almost fairy like, therefore those are the type of assets I will import in my game.
 **==17.39==**
 I created a little character. That is not how I want it to look like forever, but I want to put more focus on the background, and then the gameplay mechanics. I'll add modifications to the player sprite at the end. 
+For the player movement, I followed this tutorial: (https://www.patreon.com/GameCodeLibrary/posts/quick-and-easy-83417464?collection=798480). 
+**==17.42==**
+I just learned about cinemachine, which is a camera that follows the object of your choice, but for 2D. In 3D (from memory), I only had to put the camera inside the capsule, and it would work fine. I guess for 2D, it's different. 
