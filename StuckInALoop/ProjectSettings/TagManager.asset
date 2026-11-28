@@ -41,5 +41,14 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: background
+    uniqueID: 3592583555
+    locked: 0
+  - name: flowers
+    uniqueID: 802882835
+    locked: 0
+  - name: player
+    uniqueID: 3859352923
+    locked: 0
   m_RenderingLayers:
   - Default

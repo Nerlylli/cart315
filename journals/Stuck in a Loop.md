@@ -8,3 +8,5 @@ I created a little character. That is not how I want it to look like forever, bu
 For the player movement, I followed this tutorial: (https://www.patreon.com/GameCodeLibrary/posts/quick-and-easy-83417464?collection=798480). 
 **==17.42==**
 I just learned about cinemachine, which is a camera that follows the object of your choice, but for 2D. In 3D (from memory), I only had to put the camera inside the capsule, and it would work fine. I guess for 2D, it's different. 
+**==18.32==**
+I finished designing the background. I am quite happy with it. 
