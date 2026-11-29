@@ -10,3 +10,8 @@ For the player movement, I followed this tutorial: (https://www.patreon.com/Game
 I just learned about cinemachine, which is a camera that follows the object of your choice, but for 2D. In 3D (from memory), I only had to put the camera inside the capsule, and it would work fine. I guess for 2D, it's different. 
 **==18.32==**
 I finished designing the background. I am quite happy with it. 
+**==19.07==**
+The way I structured my hierarchy was a big fail. The assets are all over the place, and although the loop is working, it looks very messy. 
+**==19.33==**
+I fixed the mess by building a "background", "castle", "tree" assets in adobe illustrator. I put all of the specific assets that were in a similar layer together so that when I was organizing the parallax effect for each object, it would work together better (i don't know if that makes sense, but I don't know how else to explain it).
+Now it works perfectly.
