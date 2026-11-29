@@ -2,7 +2,7 @@
 // using System.Collection.Generic;
 using UnityEngine;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class BackgroundController : MonoBehaviour
 {
    private float startPos, length;
    public GameObject cam;

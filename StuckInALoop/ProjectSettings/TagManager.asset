@@ -44,11 +44,23 @@ TagManager:
   - name: background
     uniqueID: 3592583555
     locked: 0
-  - name: flowers
-    uniqueID: 802882835
+  - name: castle
+    uniqueID: 2418739049
+    locked: 0
+  - name: fog
+    uniqueID: 385968525
+    locked: 0
+  - name: tree_right
+    uniqueID: 2592920895
+    locked: 0
+  - name: tree
+    uniqueID: 4160133467
+    locked: 0
+  - name: tree_left
+    uniqueID: 62743115
     locked: 0
   - name: player
-    uniqueID: 3859352923
+    uniqueID: 1882093159
     locked: 0
   m_RenderingLayers:
   - Default

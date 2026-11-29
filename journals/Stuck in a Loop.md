@@ -13,5 +13,6 @@ I finished designing the background. I am quite happy with it.
 **==19.07==**
 The way I structured my hierarchy was a big fail. The assets are all over the place, and although the loop is working, it looks very messy. 
 **==19.33==**
-I fixed the mess by building a "background", "castle", "tree" assets in adobe illustrator. I put all of the specific assets that were in a similar layer together so that when I was organizing the parallax effect for each object, it would work together better (i don't know if that makes sense, but I don't know how else to explain it).
-Now it works perfectly.
+I fixed the mess by building a "background", "castle", "tree" assets in adobe illustrator. I put all of the specific assets that were in a similar layer together so that when I was organizing the parallax effect for each object, it would work together better (i don't know if that makes sense, but I don't know how else to explain it). Now it works perfectly.
+**==19.48==**
+I am done, for now. My next step is to add ambiance music and maybe even a menu page, even though there isn't a specific goal to the gameplay. There is no way to win, no way to lose. 
