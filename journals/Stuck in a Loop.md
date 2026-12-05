@@ -16,3 +16,7 @@ The way I structured my hierarchy was a big fail. The assets are all over the pl
 I fixed the mess by building a "background", "castle", "tree" assets in adobe illustrator. I put all of the specific assets that were in a similar layer together so that when I was organizing the parallax effect for each object, it would work together better (i don't know if that makes sense, but I don't know how else to explain it). Now it works perfectly.
 **==19.48==**
 I am done, for now. My next step is to add ambiance music and maybe even a menu page, even though there isn't a specific goal to the gameplay. There is no way to win, no way to lose. 
+
+#### Dec. 4th, 2026 
+**==19.21==**
+I am going to add background music to the game, as it is quite simple as it is. I am reusing this tutorial: https://www.youtube.com/watch?v=N8whM1GjH4w, that I had previously used for my project 2 in order to add music. 
