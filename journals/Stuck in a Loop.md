@@ -23,4 +23,5 @@ I am going to add background music to the game, as it is quite simple as it is. 
 I didn't really need to watch it, as I remembered most of the things I had to do. What I did was revisit my "Madoka Magica Snake Game", copy the script, and organize everything accordingly. 
 **==19.25==**
 The song I chose is *How to Pretend* (Instrumental), by Lucy Bedroque. The song is very whimsical and pretty. Every time I listen to it, I think of castles, princesses and princes, which is what the game background looks like. Therefore, I felt like the song matched the vibe perfectly. 
-
+**==19.41==**
+I am done with it. I like the way it looks. 
