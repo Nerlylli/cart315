@@ -20,3 +20,7 @@ I am done, for now. My next step is to add ambiance music and maybe even a menu 
 #### Dec. 4th, 2026 
 **==19.21==**
 I am going to add background music to the game, as it is quite simple as it is. I am reusing this tutorial: https://www.youtube.com/watch?v=N8whM1GjH4w, that I had previously used for my project 2 in order to add music. 
+I didn't really need to watch it, as I remembered most of the things I had to do. What I did was revisit my "Madoka Magica Snake Game", copy the script, and organize everything accordingly. 
+**==19.25==**
+The song I chose is *How to Pretend* (Instrumental), by Lucy Bedroque. The song is very whimsical and pretty. Every time I listen to it, I think of castles, princesses and princes, which is what the game background looks like. Therefore, I felt like the song matched the vibe perfectly. 
+
